@@ -26,6 +26,7 @@ requirements:
     - mammos-entity
     - mammos-units
     - onnxruntime
+    - huggingface_hub >=1
 
 test:
   imports:
