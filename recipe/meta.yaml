@@ -1,5 +1,5 @@
 {% set name = "mammos-ai" %}
-{% set version = "0.3.0" %}
+{% set version = "0.4.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/mammos_ai-{{ version }}.tar.gz
-  sha256: 9cbc4c18437ed59a38347d526da3dc752c1a4c1112a53c0c6f5aef1e1da5137b
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mammos_ai-{{ version }}.tar.gz
+  sha256: 643d0e4109fc08925bb3cbacdf751a107ca1569b5e19d8f63e666939a2675096
 
 build:
   noarch: python
