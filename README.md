@@ -7,14 +7,11 @@ Home: https://mammos-project.github.io
 
 Package license: MIT
 
-Summary: Pre-trained AI models
+Summary: Pre-trained machine-learning models for predicting magnetic material and hysteresis properties.
 
 Development: https://github.com/mammos-project/mammos-ai
 
 Documentation: https://mammos-project.github.io/mammos
-
-`mammos-ai` provides AI functionality to the MaMMoS software suite.
-
 
 Current build status
 ====================
@@ -194,6 +191,8 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@adamsmp92](https://github.com/adamsmp92/)
 * [@andrea-petrocchi](https://github.com/andrea-petrocchi/)
 * [@fangohr](https://github.com/fangohr/)
+* [@lang-m](https://github.com/lang-m/)
 
